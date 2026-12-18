@@ -2,7 +2,7 @@
 
 An interactive Power BI dashboard built on 100,000 bank transactions (Jan to Dec 2024). It shows how much money moves, where the risk is, and how stable the business is.
 
-![Dashboard](SNAPSHOT_FILE_NAME)
+![Dashboard](D&C dashboard SNAPSHOT.png)
 
 ## Dataset
 - Source: provided by my training class (for learning purposes)
