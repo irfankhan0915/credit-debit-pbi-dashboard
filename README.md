@@ -2,7 +2,7 @@
 
 An interactive Power BI dashboard built on 100,000 bank transactions (Jan to Dec 2024). It shows how much money moves, where the risk is, and how stable the business is.
 
-![Dashboard](D&C dashboard SNAPSHOT.png)
+![Dashboard](https://github.com/irfankhan0915/credit-debit-pbi-dashboard/blob/main/D%26C%20dashboard%20SNAPSHOT.png)
 
 ## Dataset
 - Source: provided by my training class (for learning purposes)
